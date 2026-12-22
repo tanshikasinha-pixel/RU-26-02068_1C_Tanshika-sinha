@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+</head>
+<body>
+
+    <h1>College Event Registration Form</h1>
+
+    <p>Welcome to our Annual College Fest 2026!
+       Register yourself to participate in the event.</p>
+
+    <form action="#" method="post">
+
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label for="category">Select Event Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">Choose an event</option>
+            <option value="dance">Dance</option>
+            <option value="singing">Singing</option>
+            <option value="coding">Coding</option>
+            <option value="sports">Sports</option>
+        </select>
+        <br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the terms and conditions.</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
